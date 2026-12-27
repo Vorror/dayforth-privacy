@@ -11,7 +11,7 @@ Dayforth keeps your places, your outings and your travel times on your iPhone. T
 
 ## What stays on your iPhone
 
-The spots you save, the outings you plan, their names and places, and the choices you make in the app are stored on your iPhone only. Dayforth has no account and no sign-in, and doesn’t sync yet. Like any app’s data, they’re included in your iPhone’s own backup if you use one (iCloud Backup or a computer). We can’t see them. For Dayforth’s widgets, it also keeps your spots’ names and places in a folder on your iPhone that only Dayforth and its widgets can read; that copy isn’t backed up, and Delete my history removes it. Dayforth also keeps daily copies on your iPhone, so you can go back to one. If you export your history, the file goes only where you send it. If you pick an address from a contact, Dayforth gets only that name and address.
+The spots you save, the outings you plan, their names and places, and the choices you make in the app are stored on your iPhone only. Dayforth has no account and no sign-in, and doesn’t sync yet. Like any app’s data, they’re included in your iPhone’s own backup if you use one (iCloud Backup or a computer). We can’t see them. For Dayforth’s widgets, it also keeps your spots’ names and places in a folder on your iPhone that only Dayforth and its widgets can read; that copy isn’t backed up, and Delete my data removes it. Dayforth also keeps daily copies on your iPhone, so you can go back to one. If you pick an address from a contact, Dayforth gets only that name and address.
 
 ## Your location
 
