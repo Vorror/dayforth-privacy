@@ -17,10 +17,6 @@ The spots you save, their names, where each one is, how you usually get there an
 
 Dayforth asks to use your location only while you’re using the app. It uses it on your iPhone to show where you are on the map, to measure travel times from where you are, and to save the place you’re standing when you choose “Where I am”. Location is optional: you can say no and still search for places and save them. Dayforth never uses your location in the background.
 
-## Trip history
-
-To learn how long your trips usually take, Dayforth keeps a history of the travel times it checks, including the places they’re checked from. It stays on your iPhone only, is never sent to us or anyone, and is deleted when you delete the app.
-
 ## Apple Maps
 
 To find places, name them and work out travel times, Dayforth asks Apple Maps. Those requests carry what Apple needs to answer them, such as the place you searched for, or the start and end of a trip. They go to Apple, not to us, and Apple’s privacy policy applies to them: [apple.com/legal/privacy](https://www.apple.com/legal/privacy/).
