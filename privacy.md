@@ -67,4 +67,4 @@ If a later version starts to collect or send anything, such as analytics or sync
 
 ## Contact
 
-Questions about privacy: [paul@madmixture.com](mailto:paul@madmixture.com).
+Questions about privacy: [privacy@dayforth.app](mailto:privacy@dayforth.app).
